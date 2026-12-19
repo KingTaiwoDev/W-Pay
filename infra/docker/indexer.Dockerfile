@@ -1,4 +1,4 @@
-FROM node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400 AS base
+FROM node:25-alpine@sha256:bdf2cca6fe3dabd014ea60163eca3f0f7015fbd5c7ee1b0e9ccb4ced6eb02ef4 AS base
 # Pick up Alpine security updates not yet baked into the pinned base digest.
 RUN apk upgrade --no-cache
 RUN corepack enable && corepack prepare pnpm@12.16.1 --activate
